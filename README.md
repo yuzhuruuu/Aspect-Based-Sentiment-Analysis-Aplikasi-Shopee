@@ -1,4 +1,4 @@
-# 🛒 Aspect-Based Sentiment Analysis (ABSA) on Shopee Reviews
+# Aspect-Based Sentiment Analysis (ABSA) on Shopee Reviews
 
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue?style=flat-square\&logo=python)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-Machine%20Learning-orange?style=flat-square\&logo=scikit-learn)
@@ -9,30 +9,30 @@ Repositori ini berisi implementasi sistem **Aspect-Based Sentiment Analysis (ABS
 
 ---
 
-## ✨ Fitur Utama
+## Fitur Utama
 
-* 🔎 **Web Scraping Otomatis**
+* **Web Scraping Otomatis**
   Ekstraksi data ulasan langsung dari Google Play Store menggunakan pustaka `google-play-scraper`.
 
-* 🧠 **Negation-Aware Pre-processing**
+*  **Negation-Aware Pre-processing**
   Pembersihan teks, normalisasi *slang*, dan lemmatisasi menggunakan **Sastrawi**, serta penyaringan *stopword* yang dimodifikasi untuk mempertahankan konteks negasi seperti *"tidak"* dan *"bukan"*.
 
-* 🔄 **Advanced Data Augmentation**
+*  **Advanced Data Augmentation**
   Mengatasi *class imbalance* menggunakan **SMOTE** yang dikombinasikan dengan teknik **Back-Translation (ID-EN-ID)**.
 
-* 🤖 **Ultra-Hybrid Stacking Ensemble**
+*  **Ultra-Hybrid Stacking Ensemble**
   Kombinasi model:
 
   * `LinearSVC`
   * `SGDClassifier`
     yang digabungkan menggunakan `Logistic Regression` sebagai *meta-model* untuk mencapai akurasi hingga **96,79%**.
 
-* 🌐 **Real-Time Dashboard**
+*  **Real-Time Dashboard**
   Antarmuka interaktif berbasis **Gradio** untuk analisis sentimen secara langsung.
 
 ---
 
-## 💻 Teknologi yang Digunakan
+##  Teknologi yang Digunakan
 
 * **Bahasa Pemrograman:** Python
 * **Data Processing:** Pandas, NumPy
@@ -42,7 +42,7 @@ Repositori ini berisi implementasi sistem **Aspect-Based Sentiment Analysis (ABS
 
 ---
 
-## 🚀 Instalasi & Cara Menjalankan
+##  Instalasi & Cara Menjalankan
 
 Ikuti langkah berikut untuk menjalankan project secara lokal:
 
@@ -93,7 +93,7 @@ http://localhost:7860
 
 ---
 
-## 📊 Hasil Evaluasi Model
+##  Hasil Evaluasi Model
 
 | Model                                  | Akurasi    |
 | -------------------------------------- | ---------- |
@@ -108,12 +108,12 @@ http://localhost:7860
 
 Coba langsung aplikasinya di sini:
 
-👉 **Hugging Face Spaces**
-https://huggingface.co/spaces/username-kamu/nama-demo-kamu
+ **Hugging Face Spaces**
+(https://huggingface.co/spaces/yusri22/ABSA-Shopee-Kel-3)
 
 ---
 
-## 👥 Tim Pengembang (Kelompok 3)
+##  Tim Pengembang (Kelompok 3)
 
 Mahasiswa Sistem Informasi, FMIPA, Universitas Negeri Semarang:
 
@@ -124,14 +124,14 @@ Mahasiswa Sistem Informasi, FMIPA, Universitas Negeri Semarang:
 
 ---
 
-## 📄 Lisensi
+##  Lisensi
 
 Project ini menggunakan lisensi **MIT License**.
 Silakan lihat file `LICENSE` untuk detail lebih lanjut.
 
 ---
 
-## 📝 Catatan
+##  Catatan
 
 * Ganti URL repository dan demo dengan milikmu sendiri.
 * Pastikan file `requirements.txt` sudah berisi semua dependency berikut:
